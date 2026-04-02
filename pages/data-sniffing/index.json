@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "开始侦测",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

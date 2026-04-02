@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "写手机手环NFC",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

@@ -1,0 +1,257 @@
+.state-bar {
+    -ms-flex-pack: justify;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between
+}
+
+.card-list .item,.state-bar .state-content {
+    -webkit-flex: 1 1 auto;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto
+}
+
+.state-bar .state-content {
+    padding-left: 30rpx;
+    position: relative
+}
+
+.state-bar .state-content .state-color {
+    background-color: var(--gray-4);
+    border-radius: 100rpx;
+    height: 16rpx;
+    left: 0;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 16rpx
+}
+
+.state-bar .state-content .state-color.error {
+    background-color: var(--red)
+}
+
+.state-bar .state-content .state-color.success {
+    background-color: var(--green)
+}
+
+.state-bar .state-content .state-text {
+    color: var(--gray-5);
+    font-size: 26rpx
+}
+
+.card-list,.state-bar {
+    background-color: #fff
+}
+
+.card-list .item {
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1rpx solid var(--gray-1);
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    margin-bottom: 30rpx;
+    padding-bottom: 30rpx
+}
+
+.card-list .item:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: 0
+}
+
+.card-list .item .card-icon {
+    -ms-flex-negative: 0;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+    position: relative
+}
+
+.card-list .item .card-icon wx-image {
+    display: block;
+    height: 80rpx;
+    width: 120rpx
+}
+
+.card-list .item .card-icon .card-icon-name {
+    color: #fff;
+    font-size: 22rpx;
+    font-weight: 700;
+    left: 8rpx;
+    opacity: 0;
+    position: absolute;
+    top: 4rpx
+}
+
+.card-list .item.item-data .card-icon {
+    background-image: -webkit-linear-gradient(45deg,#eeeff4,#ededf9);
+    background-image: linear-gradient(45deg,#eeeff4,#ededf9)
+}
+
+.card-list .item.item-data .card-icon-name {
+    color: #898d93
+}
+
+.add-card-popup {
+    padding: 40rpx 40rpx 90rpx
+}
+
+.add-card-popup .popup-content {
+    --cell-group-inset-padding: 0;
+    --cell-vertical-padding: 20rpx;
+    --cell-horizontal-padding: 20rpx;
+    --cell-background-color: var(--gray-1);
+    --cell-group-inset-border-radius: var(--border-radius-sm)
+}
+
+.add-card-popup .popup-content .taroify-cell {
+    border-radius: var(--border-radius-sm);
+    margin-bottom: 30rpx
+}
+
+.add-card-popup .popup-content .taroify-hairline--top-bottom::after,.add-card-popup .popup-content .taroify-hairline-unset--top-bottom::after {
+    border-width: 0 0rpx
+}
+
+.holder-search .taroify-search {
+    padding-left: 0;
+    padding-right: 0
+}
+
+.holder-search .taroify-search .taroify-search__content {
+    padding-left: 20rpx;
+    padding-right: 30rpx
+}
+
+.card-type-icon,.device-electricity {
+    -ms-flex-pack: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center
+}
+
+.device-electricity .electricity-icon {
+    background-color: var(--gray-2);
+    border-radius: 4rpx;
+    display: block;
+    height: 16rpx;
+    margin-right: 10rpx;
+    position: relative;
+    width: 36rpx
+}
+
+.device-electricity .electricity-icon .electricity-num {
+    background-color: var(--green);
+    border-bottom-left-radius: inherit;
+    border-top-left-radius: inherit;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    top: 0
+}
+
+.card-type-icon {
+    border-radius: 18rpx;
+    -webkit-box-shadow: inset 0 0 0 1rpx hsla(0,0%,100%,.16);
+    box-shadow: inset 0 0 0 1rpx hsla(0,0%,100%,.16);
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    height: 80rpx;
+    overflow: hidden;
+    padding: 10rpx 12rpx;
+    position: relative;
+    width: 120rpx
+}
+
+.card-type-icon::before {
+    background: -webkit-linear-gradient(315deg,hsla(0,0%,100%,.26),hsla(0,0%,100%,0) 48%),-webkit-linear-gradient(315deg,hsla(0,0%,100%,.18),hsla(0,0%,100%,0));
+    background: linear-gradient(135deg,hsla(0,0%,100%,.26),hsla(0,0%,100%,0) 48%),linear-gradient(135deg,hsla(0,0%,100%,.18),hsla(0,0%,100%,0));
+    content: "";
+    inset: 0;
+    opacity: .16;
+    position: absolute
+}
+
+.card-type-icon::after {
+    background: hsla(0,0%,100%,.16);
+    border-radius: 50%;
+    content: "";
+    height: 64rpx;
+    position: absolute;
+    right: -14rpx;
+    top: -22rpx;
+    width: 64rpx
+}
+
+.card-type-icon.is-ic {
+    background: -webkit-linear-gradient(315deg,#2f6bff,#5a8cff);
+    background: linear-gradient(135deg,#2f6bff,#5a8cff);
+    color: #fff
+}
+
+.card-type-icon.is-id {
+    background: -webkit-linear-gradient(315deg,#ff8a00,#ffb347);
+    background: linear-gradient(135deg,#ff8a00,#ffb347);
+    color: #fff
+}
+
+.card-type-icon.is-hid {
+    background: -webkit-linear-gradient(315deg,#5f6b85,#8592ad);
+    background: linear-gradient(135deg,#5f6b85,#8592ad);
+    color: #fff
+}
+
+.card-type-icon.is-idic {
+    background: -webkit-linear-gradient(315deg,#16a085,#37c7a6);
+    background: linear-gradient(135deg,#16a085,#37c7a6);
+    color: #fff
+}
+
+.card-type-icon .card-type-icon__label {
+    font-family: "Rough Motion","Trebuchet MS","Helvetica Neue",Arial,var(--base-font-family);
+    font-size: 28rpx;
+    font-weight: 700;
+    letter-spacing: 0.8rpx;
+    line-height: 1;
+    max-width: 100%;
+    position: relative;
+    text-align: center;
+    text-rendering: geometricPrecision;
+    -webkit-transform: translateY(1rpx) scaleX(1.12);
+    -ms-transform: translateY(1rpx) scaleX(1.12);
+    transform: translateY(1rpx) scaleX(1.12);
+    -webkit-transform-origin: center;
+    -ms-transform-origin: center;
+    transform-origin: center;
+    white-space: nowrap;
+    z-index: 1
+}
+
+.card-type-icon.is-hid .card-type-icon__label {
+    letter-spacing: 0.6rpx;
+    -webkit-transform: translateY(1rpx) scaleX(1.06);
+    -ms-transform: translateY(1rpx) scaleX(1.06);
+    transform: translateY(1rpx) scaleX(1.06)
+}
+
+.card-type-icon.is-idic .card-type-icon__label {
+    font-size: 22rpx;
+    letter-spacing: -0.2rpx;
+    -webkit-transform: translateY(1rpx) scaleX(1.04);
+    -ms-transform: translateY(1rpx) scaleX(1.04);
+    transform: translateY(1rpx) scaleX(1.04)
+}

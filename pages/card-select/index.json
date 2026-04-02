@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "卡片选择",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

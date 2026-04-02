@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "NFC Tools",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

@@ -1,0 +1,68 @@
+.user-privacy-popup {
+    -ms-flex-align: center;
+    -ms-flex-pack: center;
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: rgb(24 24 27/50%);
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+    left: 0;
+    padding: 40rpx;
+    pointer-events: auto;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999
+}
+
+.user-privacy-popup .privacy-popup__hd {
+    font-size: 36rpx;
+    font-weight: 700;
+    margin-bottom: 30rpx;
+    text-align: center
+}
+
+.user-privacy-popup .privacy-popup__bd {
+    font-size: 26rpx;
+    line-height: 1.75
+}
+
+.user-privacy-popup .privacy-popup__content {
+    background-color: #fff;
+    border-radius: 40rpx;
+    padding: 50rpx 40rpx;
+    position: relative
+}
+
+.user-privacy-popup .privacy-popup__tips {
+    color: #0038ff
+}
+
+.user-privacy-popup .privacy-popup__ft {
+    margin-top: 40rpx
+}
+
+.user-privacy-popup .privacy-popup__ft .agree {
+    background: -webkit-gradient(linear,left top,right top,from(#0038ff),to(#1900ff));
+    background: -webkit-linear-gradient(left,#0038ff,#1900ff);
+    background: linear-gradient(90deg,#0038ff,#1900ff);
+    border: 0;
+    border-radius: 100rpx;
+    padding: 20rpx 8rpx
+}
+
+.user-privacy-popup .privacy-popup__ft .disagree {
+    background: 0 0;
+    border: 2rpx solid rgb(0 0 0/5%);
+    border-radius: 100rpx;
+    margin-top: 30rpx;
+    padding: 20rpx 8rpx
+}
+
+.user-privacy-popup .privacy-popup__ft .agree:after,.user-privacy-popup .privacy-popup__ft .disagree:after {
+    display: none
+}

@@ -1,0 +1,62 @@
+{
+  "entryPagePath": "pages/index/index",
+  "pages": [
+    "pages/index/index",
+    "pages/user/index",
+    "pages/holder/index",
+    "pages/card/index",
+    "pages/card-write/index",
+    "pages/phone-card-write/index",
+    "pages/card-data-edit/index",
+    "pages/index-step-1/index",
+    "pages/index-step-3/index",
+    "pages/share-card/index",
+    "pages/search-device/index",
+    "pages/device-upgrade/index",
+    "pages/card-select/index",
+    "pages/card-diff/index",
+    "pages/webview/index",
+    "pages/card-mima-list/index",
+    "pages/card-qa-list/index",
+    "pages/function-setting/index",
+    "pages/data-sniffing/index"
+  ],
+  "permission": {},
+  "tabBar": {
+    "color": "#9CA2B5",
+    "selectedColor": "#000",
+    "borderStyle": "white",
+    "backgroundColor": "#fff",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/index/index",
+        "iconPath": "assets/images/home1.png",
+        "selectedIconPath": "assets/images/home2.png"
+      },
+      {
+        "text": "卡包",
+        "pagePath": "pages/holder/index",
+        "iconPath": "assets/images/holder1.png",
+        "selectedIconPath": "assets/images/holder2.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/user/index",
+        "iconPath": "assets/images/user1.png",
+        "selectedIconPath": "assets/images/user2.png"
+      }
+    ]
+  },
+  "renderer": "webview",
+  "requiredPrivateInfos": [],
+  "__usePrivacyCheck__": true,
+  "componentFramework": "exparser",
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "WeChat",
+    "navigationBarTextStyle": "black"
+  },
+  "plugins": {}
+}

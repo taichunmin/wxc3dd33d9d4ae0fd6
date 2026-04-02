@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "功能设置",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

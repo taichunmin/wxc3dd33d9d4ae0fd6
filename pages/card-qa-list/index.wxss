@@ -1,0 +1,51 @@
+page {
+    background-color: var(--gray-1)
+}
+
+.qa-card {
+    margin-bottom: 50rpx
+}
+
+.qa-card .card-header {
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    color: var(--gray-5);
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex
+}
+
+.qa-card .taroify-collapse-item {
+    background-color: #fff;
+    border-radius: var(--border-radius-sm);
+    -webkit-box-shadow: 0 10rpx 40rpx 0 rgba(0,0,0,.03);
+    box-shadow: 0 10rpx 40rpx 0 rgba(0,0,0,.03);
+    margin-bottom: 28rpx;
+    padding: 10rpx 28rpx;
+    position: relative
+}
+
+.qa-card .taroify-collapse-item .taroify-cell {
+    padding: 20rpx 0
+}
+
+.qa-card .taroify-collapse-item .taroify-cell__value,.qa-card .taroify-collapse-item .taroify-collapse-item__title--expanded::after,.qa-card .taroify-collapse-item.taroify-collapse-item--bordered::after {
+    display: none
+}
+
+.qa-card .taroify-collapse-item .taroify-collapse-item__content {
+    --collapse-item-content-padding: 20rpx 0;
+    --collapse-item-content-font-size: 28rpx;
+    border-top: 2rpx solid var(--gray-1)
+}
+
+.qa-card .taroify-collapse-item .taroify-collapse-item__content .h5-p {
+    color: var(--gray-4);
+    font-size: 28rpx;
+    margin-bottom: 10rpx
+}
+
+.qa-card .taroify-collapse-item .taroify-cell--clickable:active {
+    --cell-active-color: transparent
+}

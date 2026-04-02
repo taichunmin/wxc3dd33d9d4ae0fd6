@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "写卡",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

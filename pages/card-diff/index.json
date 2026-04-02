@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "数据对比",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}
